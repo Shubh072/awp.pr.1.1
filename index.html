@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shubham Gayakwad - Complete Bio Data</title>
+  <!-- Import TailwindCSS for utility-first styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+  />
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Montserrat:wght@600;700&display=swap");
+
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.42857143;
+      color: #333;
+      background: #fff;
+      min-height: 100vh;
+    }
+
+    /* Main theme colors: red and white */
+    :root {
+      --main-red: #940c0c;
+      --main-red-dark: #940c0c;
+      --main-white: #ffffff;
+      --main-gray-light: #f9fafb;
+      --main-gray-lighter: #fef2f2;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--main-red) 0%, var(--main-red-dark) 100%);
+      color: var(--main-white);
+      padding: 3rem 2rem;
+      text-align: center;
+      border-radius: 0 0 50% 50% / 50%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero h1 {
+      font-family: "Montserrat", sans-serif;
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      animation: fadeInUp 1s ease-out;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+      opacity: 0.9;
+    }
+
+    .section {
+      padding: 3rem 2rem;
+      margin-bottom: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(220, 38, 38, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      background: var(--main-white);
+      color: #1f2937;
+    }
+
+    .section:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(220, 38, 38, 0.3);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .skill-card {
+      background: var(--main-gray-lighter);
+      padding: 1.5rem;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(220, 38, 38, 0.1);
+      transition: transform 0.3s ease;
+      color: #b91c1c;
+    }
+
+    .skill-card:hover {
+      transform: scale(1.05);
+      background: var(--main-red);
+      color: var(--main-white);
+      box-shadow: 0 8px 20px rgba(185, 28, 28, 0.5);
+    }
+
+    .experience-item,
+    .education-item,
+    .publication-item,
+    .workshop-item,
+    .training-item,
+    .certification-item {
+      background: var(--main-gray-lighter);
+      margin-bottom: 1.5rem;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(220, 38, 38, 0.1);
+      position: relative;
+      color: #7f1d1d;
+    }
+
+    .experience-item::before,
+    .education-item::before,
+    .publication-item::before,
+    .workshop-item::before,
+    .training-item::before,
+    .certification-item::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 5px;
+      height: 100%;
+      background: linear-gradient(to bottom, var(--main-red), var(--main-red-dark));
+      border-radius: 5px 0 0 5px;
+    }
+
+    .exp-header h3 {
+      color: var(--main-red);
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .exp-header h4 {
+      color: #dc2626;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .exp-divider {
+      height: 2px;
+      background: linear-gradient(to right, var(--main-red), transparent);
+      margin: 1rem 0;
+    }
+
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      color: #7f1d1d;
+    }
+
+    .contact-item {
+      text-align: center;
+      color: #7f1d1d;
+      transition: color 0.3s ease;
+    }
+
+    .contact-item:hover {
+      color: var(--main-red);
+    }
+
+    .typing-effect {
+      overflow: hidden;
+      white-space: nowrap;
+      animation: typing 3s ease-in-out, blink-caret 0.75s step-end infinite;
+      display: inline-block;
+      max-width: 100%;
+      color: var(--main-white);
+    }
+
+    .typing-effect::after {
+      content: "|";
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .project-card {
+      background: var(--main-gray-lighter);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(220, 38, 38, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(220, 38, 38, 0.2);
+    }
+
+    .project-image {
+      width: 100%;
+      height: 180px;
+      background: linear-gradient(135deg, var(--main-red) 0%, var(--main-red-dark) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      color: white;
+    }
+
+    .project-content {
+      padding: 1.5rem;
+    }
+
+    .project-content h3 {
+      color: var(--main-red);
+      margin-bottom: 0.75rem;
+      font-size: 1.2rem;
+    }
+
+    .project-content p {
+      color: #4b5563;
+      line-height: 1.6;
+    }
+
+    .education-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+
+    .education-table th,
+    .education-table td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 2px solid var(--main-gray-lighter);
+    }
+
+    .education-table th {
+      background: var(--main-red);
+      color: white;
+      font-weight: 600;
+    }
+
+    .education-table tr:hover {
+      background: var(--main-gray-lighter);
+    }
+
+    .hobbies-grid {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+
+    .hobby-item {
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .hobby-item:hover {
+      transform: scale(1.1);
+    }
+
+    .hobby-item span {
+      font-size: 3rem;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes typing {
+      from {
+        width: 0;
+      }
+      to {
+        width: 100%;
+      }
+    }
+
+    @keyframes blink-caret {
+      from,
+      to {
+        border-color: transparent;
+      }
+      50% {
+        border-color: var(--main-white);
+      }
+    }
+
+    .particle {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 50%;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+      .section {
+        padding: 2rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container mx-auto">
+      <h1 class="typing-effect">Shubham Gayakwad</h1>
+      <p>Cyber Security Enthusiast | Developer | Educator</p>
+      <img
+        src="dev.png"
+        alt="Shubham Gayakwad"
+        class="mx-auto mt-4 rounded-full border-4 border-white w-32 h-32 object-cover"
+      />
+      <p class="mt-2 font-semibold">Experience: 1+ years</p>
+      <p class="font-semibold">Education: BTech – CSE (Cybersecurity)</p>
+    </div>
+    <!-- Animated Particles -->
+    <div class="particle" style="top: 10%; left: 20%; animation-delay: 0s"></div>
+    <div class="particle" style="top: 20%; left: 80%; animation-delay: 1s"></div>
+    <div class="particle" style="top: 40%; left: 15%; animation-delay: 2s"></div>
+    <div class="particle" style="top: 60%; left: 85%; animation-delay: 3s"></div>
+  </header>
+
+  <!-- About Section -->
+  <section class="section container mx-auto">
+    <h2 class="text-3xl font-bold mb-4 text-center" style="color: var(--main-red);">
+      <i class="fas fa-user-circle mr-2"></i>About Me
+    </h2>
+    <p class="text-lg text-center leading-relaxed max-w-4xl mx-auto text-justify">
+        My name is Shubham Gayakwad, and I am currently pursuing a B.Tech in Computer Science with a 
+        specialization in Cybersecurity. I have developed a strong academic foundation through in-depth
+        coursework in Computer Networking, Data Structures & Algorithms, Internet of Things (IoT), and
+        Advanced Programming. These studies have equipped me with the technical expertise to design, 
+        implement, and analyze innovative cybersecurity solutions, while fostering a problem-solving 
+        mindset essential for addressing modern digital security challenges.
+    </p>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section container mx-auto">
+    <h2 class="text-3xl font-bold mb-6 text-center" style="color: var(--main-red);">
+      <i class="fas fa-briefcase mr-2"></i>Professional Experience
+    </h2>
+    
+    <div class="experience-item max-w-4xl mx-auto">
+      <div class="exp-header">
+        <h3>Cybersecurity Intern</h3>
+        <h4>EduSkills | AICTE | Palo Alto Networks (Apr 2025 – Jun 2025)</h4>
+      </div>
+      <div class="exp-divider"></div>
+      <p>
+        Completed a comprehensive internship in collaboration with Palo Alto Networks. This program provided extensive hands-on experience 
+        in network security, firewalls, threat detection, incident response, SOC tools, and cybersecurity
+        best practices. I engaged in practical labs and real-time simulations using Palo Alto NGFW technologies, 
+        enhancing my technical expertise and building a strong foundation in security principles. This experience
+        has strengthened my readiness for real-world cybersecurity challenges.
+      </p>
+    </div>
+
+    <div class="experience-item max-w-4xl mx-auto">
+      <div class="exp-header">
+        <h3>Data Science Master Intern</h3>
+        <h4>EduSkills | AICTE | Altair (Oct 2024 – Dec 2024)</h4>
+      </div>
+      <div class="exp-divider"></div>
+      <p>
+        Completed a 10-week virtual internship focused on data science fundamentals,
+        tools, and applications. Gained hands-on experience in data preprocessing, statistical 
+        analysis, machine learning model development, and visualization techniques. Collaborated on 
+        real-world datasets to solve analytical problems and generate actionable insights.
+      </p>
+    </div>
+
+    <div class="experience-item max-w-4xl mx-auto">
+      <div class="exp-header">
+        <h3>Cybersecurity – IAM Developer Virtual Job Simulation</h3>
+        <h4>Tata Consultancy Services (TCS)</h4>
+      </div>
+      <div class="exp-divider"></div>
+      <p>
+        Assisted the cybersecurity consulting team in developing Identity and Access Management (IAM) solutions to strengthen digital defenses.
+        Gained practical experience in access control, authentication, and authorization mechanisms.
+        Learned industry best practices for securing digital infrastructures in alignment with organizational policies and compliance standards.
+      </p>
+    </div>
+
+    <div class="experience-item max-w-4xl mx-auto">
+      <div class="exp-header">
+        <h3>Event Lead</h3>
+        <h4>IEEE Student Chapter Innovare - College Level</h4>
+      </div>
+      <div class="exp-divider"></div>
+      <p>
+        As Head of the Cultural Committee and Head of the Japanese Committee in the IEEE Student
+        Chapter Innovare at PCET's Pimpri Chinchwad University, I had the privilege of leading a 
+        team of over 40 students. My responsibilities included planning and executing a wide range 
+        of events — from technical workshops to cultural programs and cross-cultural initiatives. I
+        coordinated with faculty advisors, delegated tasks, and provided mentorship to ensure each 
+        event ran smoothly. This role strengthened my skills in leadership, event management, 
+        communication, and team coordination.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section container mx-auto" style="background: var(--main-gray-lighter);">
+    <h2 class="text-3xl font-bold mb-6 text-center" style="color: var(--main-red);">
+      <i class="fas fa-project-diagram mr-2"></i>Featured Projects
+    </h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="project-image">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <div class="project-content">
+          <h3>Cybersecurity Dashboard</h3>
+          <p>
+            A comprehensive security monitoring system featuring real-time threat detection, 
+            vulnerability assessment, and incident response capabilities using Python and MySQL.
+          </p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <i class="fas fa-network-wired"></i>
+        </div>
+        <div class="project-content">
+          <h3>Network Security Scanner</h3>
+          <p>
+            A Python-based network security scanner that identifies vulnerabilities, open ports, 
+            and potential security threats in network infrastructure with detailed reporting.
+          </p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <div class="project-content">
+          <h3>Data Analytics Platform</h3>
+          <p>
+            A comprehensive data analysis tool built with Python and Excel integration, featuring 
+            advanced analytics, visualization, and business intelligence reporting capabilities.
+          </p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <i class="fab fa-linux"></i>
+        </div>
+        <div class="project-content">
+          <h3>Linux Administration Suite</h3>
+          <p>
+            A collection of shell scripts and tools for Linux system administration, including 
+            automated backup solutions, system monitoring, and security hardening scripts.
+          </p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <i class="fas fa-database"></i>
+        </div>
+        <div class="project-content">
+          <h3>Secure Database Management</h3>
+          <p>
+            A MySQL-based secure database management system with encryption, access controls, 
+            and audit logging for sensitive data protection and compliance requirements.
+          </p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <i class="fab fa-java"></i>
+        </div>
+        <div class="project-content">
+          <h3>Java Security Framework</h3>
+          <p>
+            A robust Java-based security framework implementing authentication, authorization, 
+            and encryption mechanisms for enterprise-level applications with comprehensive logging.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Competency Section -->
+  <section class="section container mx-auto">
+    <h2 class="text-3xl font-bold mb-6 text-center" style="color: var(--main-red);">
+      <i class="fas fa-cogs mr-2"></i>Core Competency & Programming Skills
+    </h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <i class="fas fa-code text-4xl mb-2"></i>
+        <h3 class="text-xl font-semibold">Programming Languages</h3>
+        <p>Python, Java, C++, C, PL-SQL, HTML, CSS, JavaScript</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-globe text-4xl mb-2"></i>
+        <h3 class="text-xl font-semibold">Web Development</h3>
+        <p>HTML5, CSS3, JavaScript, Bootstrap, Node.js</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-database text-4xl mb-2"></i>
+        <h3 class="text-xl font-semibold">Database & Tools</h3>
+        <p>DBMS, MySQL, Excel, Git</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-laptop-code text-4xl mb-2"></i>
+        <h3 class="text-xl font-semibold">Development Tools</h3>
+        <p>VS Code, IntelliJ IDEA, VMware, VirtualBox, Google Colab</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-robot text-4xl mb-2"></i>
+        <h3 class="text-xl font-semibold">Specialized Subjects</h3>
+        <p>Ad hoc Networking, Artificial Intelligence, IoT, Data Structures</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section container mx-auto" style="background: var(--main-gray-lighter);">
+    <h2 class="text-3xl font-bold mb-6 text-center" style="color: var(--main-red);">
+      <i class="fas fa-graduation-cap mr-2"></i>Education
+    </h2>
+    <div class="max-w-4xl mx-auto">
+      <table class="education-table">
+        <thead>
+          <tr>
+            <th>Examination</th>
+            <th>Institution</th>
+            <th>Percentage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>B.Tech - Computer Science (Cybersecurity)</strong></td>
+            <td>Pimpri Chinchwad University, Pune</td>
+            <td>Pursuing</td>
+          </tr>
+          <tr>
+            <td>12th Standard</td>
+            <td>-</td>
+            <td>64%</td>
+          </tr>
+          <tr>
+            <td>10th Standard</td>
+            <td>-</td>
+            <td>87%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="section container mx-auto">
+    <h2 class="text-3xl font-bold mb-6 text-center" style="color: var(--main-red);">
+      <i class="fas fa-trophy mr-2"></i>Profile & Achievements
+    </h2>
+    <div class="experience-item max-w-4xl mx-auto">
+      <ul class="list-disc list-inside space-y-2">
+        <li><strong>Doctorate in Computer Engineering (Honoris Causa)</strong> - 2024</li>
+        <li>
+            I have actively contributed to the IEEE Student Chapter Innovare at Pimpri Chinchwad University, Pune,
+            serving as the Workshop Member while also taking on leadership roles as the Head of the Cultural 
+            Committee and Head of the Japanese Committee. My responsibilities included organizing and managing
+            diverse technical and non-technical events, fostering cross-cultural engagement, and ensuring smooth 
+            execution of workshops and cultural programs. These experiences have strengthened my leadership, event
+            management, and collaboration skills, while enhancing my ability to work effectively in multicultural 
+            and multidisciplinary environments.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section container mx-auto">
+    <h2 class="text-3xl font-bold mb-6 text-center" style="color: var(--main-red);">
+      <i class="fas fa-certificate mr-2"></i>Online Certifications & Training
+    </h2>
+    <div class="certification-item max-w-4xl mx-auto">
+      <ul class="list-disc list-inside space-y-2">
+        <li>
+          FDP - Generative AI and Prompt Engineering organized by Khalsa College for Women, Ludhiana
+        </li>
+        <li>Generative AI and Prompt Engineering organized by Khalsa College for Women, Ludhiana</li>
+        <li>
+          FDP - Integrated Approaches to Real-Time IoT Data Analytics and Decision Making Using Lightweight
+          Deep Learning Models, organized by IIIT Kottayam Kerala, in association with NIT Kurukshetra,
+          Haryana
+        </li>
+        <li>Skill course - AI for All by Intel Technology India Private Limited</li>
+        <li><strong>Agile With Atlassian Jira</strong> - Atlassian University (September 2025)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section class="section container mx-auto" style="background: var(--main-gray-lighter);">
+    <h2 class="text-3xl font-bold mb-6 text-center" style="color: var(--main-red);">
+      <i class="fas fa-heart mr-2"></i>Hobbies & Interests
+    </h2>
+    <div class="hobbies-grid">
+      <div class="hobby-item">
+        <span>💻</span>
+        <p class="font-semibold">Coding</p>
+      </div>
+      <div class="hobby-item">
+        <span>📚</span>
+        <p class="font-semibold">Reading</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section container mx-auto">
+    <h2 class="text-3xl font-bold mb-6 text-center" style="color: var(--main-red);">
+      <i class="fas fa-envelope mr-2"></i>Contact Information
+    </h2>
+    <div class="contact-info max-w-4xl mx-auto">
+      <div class="contact-item">
+        <i class="fas fa-envelope text-3xl mb-2"></i>
+        <p>shubham.gayakwad23@pcu.edu.in</p>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-phone text-3xl mb-2"></i>
+        <p>+91 878 084 1063</p>
+      </div>
+      <div class="contact-item">
+        <i class="fab fa-linkedin text-3xl mb-2"></i>
+        <p>linkedin.com/in/shubh-gayakwad2/</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-red-700 text-white py-6 mt-8">
+    <div class="container mx-auto text-center">
+      <p>&copy; 2025 Shubham Gayakwad. Crafted with creativity and code.</p>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener("DOMContentLoaded", (event) => {
+      const sections = document.querySelectorAll(".section");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = 1;
+              entry.target.style.transform = "translateY(0)";
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+
+      sections.forEach((section) => {
+        section.style.opacity = 0;
+        section.style.transform = "translateY(30px)";
+        section.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+        observer.observe(section);
+      });
+    });
+  </script>
+</body>
+</html>
